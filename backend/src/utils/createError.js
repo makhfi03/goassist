@@ -4,4 +4,4 @@ const createError = (message, statusCode) => {
   return error;
 };
 
-module.exports = createError;
+export default createError;
