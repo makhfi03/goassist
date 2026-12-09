@@ -1,6 +1,6 @@
-const express = require('express');
-const cors = require('cors');
-const errorHandler = require('./middlewares/error.middleware');
+import express from 'express';
+import cors from 'cors';
+import errorHandler from './middlewares/error.middleware.js';
 
 const app = express();
 
@@ -17,4 +17,4 @@ app.use((req, res) => {
 
 app.use(errorHandler);
 
-module.exports = app;
+export default app;
