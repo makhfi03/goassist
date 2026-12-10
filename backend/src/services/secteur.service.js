@@ -9,5 +9,5 @@ export const getAllSecteurs = async (actif) => {
         filter.actif = false;
     }
 
-    return (await Secteur.find(filter)).toSorted({ libelle: 1 });
+    return Secteur.find(filter).sort({ libelle: 1 });
 }
