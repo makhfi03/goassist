@@ -2,6 +2,8 @@ import express from 'express';
 import cors from 'cors';
 import errorHandler from './middlewares/error.middleware.js';
 import authRoutes from './routes/auth.routes.js';
+import secteurRoutes from './routes/secteur.routes.js';
+import siteRoutes from './routes/site.routes.js';
 
 const app = express();
 
@@ -13,6 +15,8 @@ app.get('/api/health', (req, res) => {
 });
 
 app.use('/api/auth', authRoutes);
+app.use('/api/secteurs', secteurRoutes);
+app.use('/api/sites', siteRoutes);
 
 app.use((req, res) => {
   res.status(404).json({ success: false, message: 'Route introuvable' });
