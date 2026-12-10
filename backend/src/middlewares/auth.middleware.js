@@ -4,8 +4,8 @@ import createError from '../utils/createError.js';
 
 export const protect = async (req, res, next) =>{
     try{
-        const authHeader = req.headers.authoriation;
-        if(!authHeader || !authHeader.startsWith('Bearer')){
+        const authHeader = req.headers.authorization;
+        if(!authHeader || !authHeader.startsWith('Bearer ')){
             throw createError('Authentification requise', 401);
         }
 
@@ -24,7 +24,7 @@ export const protect = async (req, res, next) =>{
     }
 }
 
-export const authorie = (allowedRoles) =>{
+export const authorize = (allowedRoles) =>{
     return (req , res , next) => {
         if(!req.user || !allowedRoles.includes(req.user.role)){
             return next(createError('Acces interdit pour votre role', 403));
