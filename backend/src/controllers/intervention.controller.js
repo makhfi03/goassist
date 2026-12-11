@@ -50,7 +50,7 @@ export const addNote = async (req, res, next) => {
 
 export const getProches = async (req, res, next) => {
   try {
-    const interventions = await getNearbyInterventions(req.user, req.query.rayon);
+    const interventions = await getNearByInterventions(req.user, req.query.rayon);
     res.status(200).json({ interventions });
   } catch (error) {
     next(error);
