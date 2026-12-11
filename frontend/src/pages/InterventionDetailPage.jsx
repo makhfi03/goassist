@@ -109,7 +109,7 @@ const InterventionDetailPage = () => {
                     </div>
 
                     <div className="card">
-                        <h3 style={{ marginTop: 0 }}>Historique des statuts (US12)</h3>
+                        <h3 style={{ marginTop: 0 }}>Historique des statuts</h3>
                         {intervention.historique.map((h, i) => (
                             <div key={i} className="row-item">
                                 <span className={`badge st-${h.statut}`}>{h.statut}</span>
