@@ -148,7 +148,7 @@ const checkRayon = (rayon) => {
 }
 
 const checkTech = async (tech) => {
-    if (!tech.disponinilite) {
+    if (!tech.disponibilite) {
         throw createError('Vous devez etre disponible', 409);
     }
     if (!tech.localisation?.coordinates?.length) {
