@@ -5,6 +5,7 @@ import authRoutes from './routes/auth.routes.js';
 import secteurRoutes from './routes/secteur.routes.js';
 import siteRoutes from './routes/site.routes.js';
 import interventionRoutes from './routes/intervention.routes.js';
+import technicienRoutes from './routes/technicien.routes.js';
 
 const app = express();
 
@@ -19,6 +20,7 @@ app.use('/api/auth', authRoutes);
 app.use('/api/secteurs', secteurRoutes);
 app.use('/api/sites', siteRoutes);
 app.use('/api/interventions', interventionRoutes);
+app.use('/api/techniciens', technicienRoutes);
 
 app.use((req, res) => {
   res.status(404).json({ success: false, message: 'Route introuvable' });
